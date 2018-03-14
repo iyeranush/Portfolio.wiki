@@ -35,8 +35,8 @@ If n models can be printed at once instead of 1, why not?
 
 ### Estimate print time for a 3D CAD model
 - If you are a 3D printer enthusiast who likes to try out different prints, then you might also want to know how long the print would take.
-- Several slicing engines for 3D models, spits this information.
-- The module I built, gives information, without having to use a slicing engine.
+- Several slicing engines for 3D models provide this information.
+- The module I built, gives information without having to use a slicing engine.
 
 **Algorithm:**
 - Given a 3D model predict the printing time of the model.
