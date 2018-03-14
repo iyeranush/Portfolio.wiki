@@ -83,9 +83,9 @@ If n models can be printed at once instead of 1, why not?
 
 ![code snippet](https://github.com/iyeranush/Portfolio/blob/master/images/my_style_of_coding.png)
 
-- Using proper variable names
+- Using `descriptive` variable names
 - Adding new line wherever necessary
-- Comment only if and whereever necessary
+- Comment only if and wherever necessary
 - Modularize
 - Enjoy!
 ***
