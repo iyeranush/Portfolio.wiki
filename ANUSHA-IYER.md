@@ -89,6 +89,7 @@ If n models can be printed at once instead of 1, why not?
 - Modularize
 - Favorite editor so far: vim
 - Enjoy!
+- To find more samples of my coding pattern [click here](https://github.com/iyeranush/100daysOfCoding)
 ***
 
 
