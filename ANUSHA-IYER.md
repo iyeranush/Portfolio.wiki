@@ -31,6 +31,8 @@ If n models can be printed at once instead of 1, why not?
 - Sure, there is always.
 - Can improve the algorithm to use space more efficiently. Pack the 2D structure efficiently.
 
+***
+
 ### Estimate print time for a 3D CAD model
 - If you are a 3D printer enthusiast who likes to try out different prints, then you might also want to know how long the print would take.
 - Several slicing engines for 3D models, spits this information.
@@ -54,6 +56,8 @@ If n models can be printed at once instead of 1, why not?
 **Improvements?**
 - More features can be added.
 
+***
+
 ### Scheduling printing tasks for an organization
 - Given n tasks with m dependent tasks, scheduled it in a calendar format.
 - Allow for rescheduling tasks.
@@ -73,3 +77,8 @@ If n models can be printed at once instead of 1, why not?
 - Very tricky to implement scheduling for highly dependent tasks.
 - To build extremely modularized structure in order to keep each functionality separated.
 
+***
+
+And a thirst to learn more.
+
+Thank you!
