@@ -7,7 +7,7 @@ LinkedIn: https://www.linkedin.com/in/iyeranusha
 
 
 
-### <span style="color:blue">Merge 3D models for a 3D printer:</span>
+### Merge 3D models for a 3D printer:
 - Given multiple 3D models, created a file that had the merged models.  
 - Developed an algorithm to merge the models together.
 
