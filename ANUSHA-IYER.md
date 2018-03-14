@@ -40,13 +40,13 @@ If n models can be printed at once instead of 1, why not?
 
 **What did I do?:**
 - Given a 3D model predict the printing time of the model.
-- Use the data from real printers.
+- Used the data from real printers.
 - Some of the features included were: Volume, surface area, printer type, layer thickness, etc.
 - These features were not linearly related.
 - Applied Random Forest on these features and fed it print time for several types of models.
 - Data set contained around 500 rows. With several combination of values for the features along with the original print time.
 - Predicts with 82% accuracy of the actual print time.
-- Use pandas, numpy for implementation.
+- Used pandas, numpy for implementation.
 
 **Why did I predict this?**
 - Its always useful to know how long the print going to take.
