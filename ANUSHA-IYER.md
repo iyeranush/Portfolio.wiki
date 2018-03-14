@@ -54,7 +54,7 @@ If n models can be printed at once instead of 1, why not?
 - Very helpful for larger organization with several prints per day.
 
 **Improvements?**
-- More features can be added.
+- More features can be added but not limited to, like material used to print, resolution of the print, how sparse is the 3D model etc.
 
 ***
 
