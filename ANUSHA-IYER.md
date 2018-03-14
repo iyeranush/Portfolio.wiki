@@ -87,6 +87,7 @@ If n models can be printed at once instead of 1, why not?
 - Adding new line wherever necessary
 - Comment only if and wherever necessary
 - Modularize
+- Favorite editor so far: vim
 - Enjoy!
 ***
 
