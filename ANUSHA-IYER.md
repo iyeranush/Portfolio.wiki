@@ -1,6 +1,3 @@
-## ANUSHA IYER
-
-
 Software Engineer | Computer Science Enthusiast | An optimist
 
 
