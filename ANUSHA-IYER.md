@@ -11,7 +11,7 @@ LinkedIn: https://www.linkedin.com/in/iyeranusha
 - Given multiple 3D models, created a file that had the merged models.  
 - Developed an algorithm to merge the models together.
 
-[[images/merged_model.png]]
+![Merged Models](images/merged_model.png)
 
 **Algorithm:**
 - Given: A larger rectangular area called `build plate` to fit `n` rectangular shapes.
