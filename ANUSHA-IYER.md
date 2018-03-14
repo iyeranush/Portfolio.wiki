@@ -6,7 +6,6 @@ LinkedIn: https://www.linkedin.com/in/iyeranusha
 ***
 
 
-Projects:
 
 ### Merge 3D models for a 3D printer:
 - Given multiple 3D models, created a file that had the merged models.  
