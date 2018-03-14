@@ -38,9 +38,9 @@ If n models can be printed at once instead of 1, why not?
 - Several slicing engines for 3D models provide this information.
 - The module I built, gives information without having to use a slicing engine.
 
-**Algorithm:**
+**What did I do?:**
 - Given a 3D model predict the printing time of the model.
-- Used dataset from real printers.
+- Use the data from real printers.
 - Some of the features included were: Volume, surface area, printer type, layer thickness, etc.
 - These features were not linearly related.
 - Applied Random Forest on these features and fed it print time for several types of models.
